@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="morelearning/morelearning.vcxproj" Id="29214266-bf4d-4553-98c0-1b65acc0e0a4" />
+</Solution>
